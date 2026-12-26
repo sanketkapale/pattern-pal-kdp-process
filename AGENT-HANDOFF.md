@@ -32,3 +32,6 @@ never leave the repos stale behind the actual process. Public repo gets process-
 changes only (no word banks, keywords, interiors, competitive data, personal data or
 secrets); private repo gets everything else. A change is not finished until both repos
 reflect it and the push is verified.
+
+## File sync (2026-12-26)
+Finished outputs: `Pattern Pal Data by Muse` folder (00 Research + one folder per book, README-UPLOAD-GUIDE.txt + MANIFEST.txt) mirrored on Sanket's PC Desktop, Google Drive and Muse workspace. Any file change replaces the PC + Drive copy in the same session; update MANIFEST checksums. Upload files per book: interior.pdf + cover-wrap.pdf only; listing from listing-and-keywords.md.

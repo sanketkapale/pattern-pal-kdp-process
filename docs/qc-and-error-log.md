@@ -24,3 +24,10 @@
 ## Interior errors (2026-12-25)
 Duplicate/missing puzzle words claimed verified; page-bottom overflow; title-page overlap; proportional grid font wavy; word list off centre axis; crammed columns; trivia/page-number collision; stale print-size claims; polish misses (Sci-Fi, DJ Booth, Leftovers, contents Solutions entry).
 Rule: full audit after every fix — rendered visual inspection + margins + overlaps + 8-direction word count + centre measurements. Never claim checked on one angle.
+
+## 2026-12-26 — Book 1 cover-wrap was NOT upload-ready (caught in PC-folder QC)
+- Front reused sample cover-v12.png carrying "Private sample — cover concept, not for publication" in the bottom band.
+- Back theme line "School Days • Road Trips • Fashion • Holidays" clipped at both edges.
+- Fix: cover-v13-final.png (sample line removed), wrap rebuilt with fit-to-width back lines; preview visually re-inspected clean.
+- Rule: never reuse a sample/concept front in a production wrap without scanning every line for sample text; fit() every back-cover line to panel width minus margins.
+- Sync rule (Sanket, 2026-12-26): finished book/research files live in "Pattern Pal Data by Muse" (00 Research + one folder per book) mirrored on PC Desktop, Google Drive and Muse workspace; any change here replaces the PC + Drive copy in the same session, with MANIFEST.txt checksums.
