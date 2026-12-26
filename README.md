@@ -8,7 +8,8 @@ Public process record for the Pattern Pal Amazon KDP imprint: how books are rese
 3. `docs/timeline.md` — dated history.
 4. `docs/pipeline.md` — step-by-step production pipeline.
 5. `docs/workflow-and-processes.md` — full workflow detail.
-6. `docs/qc-and-error-log.md`, `docs/cover-rules.md`, `docs/compliance.md` — before producing or checking anything.
+6. `docs/niche-research.md` — how the niches were chosen (2026-12-25 fresh research).
+7. `docs/qc-and-error-log.md`, `docs/cover-rules.md`, `docs/compliance.md` — before producing or checking anything.
 
 ## Current status (2026-12-26)
 Three finished book packs (two nostalgic large-print word-search books, one colour-by-number mosaic book). None published, nothing spent. Next: P1 pipeline fixes, employer outside-work clearance decision, launch calendar, 12 Jan 2027 market re-check.

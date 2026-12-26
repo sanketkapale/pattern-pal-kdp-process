@@ -21,4 +21,14 @@ Never claim work is done/checked/verified until, after the last fix: rendered pa
 Review-complaint mining is inference (Amazon review text inaccessible); December demand data is Christmas-inflated (re-check ~12 Jan 2027); trivia facts not yet source-logged; cross-book word overlap measured at 30.8% of Book 2 unique words (dedup ledger is P1); no launch/review plan yet; UK localisation deferred; no automated one-command regression gate yet (P1).
 
 ## How to work
-Read README.md read-order. Update docs/status-and-next-steps.md and docs/timeline.md as work lands. Keep secrets and personal data out of git entirely.
+Read README.md read-order. Update docs/status-and-next-steps.md and docs/timeline.md as work lands, and follow the GitHub record rule below. Keep secrets and personal data out of git entirely.
+
+## GitHub record rule (owner instruction, 2026-12-26)
+This repository (public process docs) and its private companion (full record) are the
+permanent, owner-held record of the project. ALWAYS update GitHub when any of these change:
+process flows, pipeline steps, QC rules, error log entries, compliance rules, book status,
+research findings, or timeline events. Update in the same work session as the change —
+never leave the repos stale behind the actual process. Public repo gets process-level
+changes only (no word banks, keywords, interiors, competitive data, personal data or
+secrets); private repo gets everything else. A change is not finished until both repos
+reflect it and the push is verified.
