@@ -1,0 +1,26 @@
+# Binaries / deliverables (kept in cloud drive, not git)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+# Python
+__pycache__/
+*.pyc
+pylibs/
+.venv/
+venv/
+# Caches / logs
+grid-cache.json
+*.log
+.DS_Store
+# Secrets - never commit
+.env
+.env.*
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
