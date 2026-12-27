@@ -31,3 +31,8 @@ Rule: full audit after every fix — rendered visual inspection + margins + over
 - Fix: cover-v13-final.png (sample line removed), wrap rebuilt with fit-to-width back lines; preview visually re-inspected clean.
 - Rule: never reuse a sample/concept front in a production wrap without scanning every line for sample text; fit() every back-cover line to panel width minus margins.
 - Sync rule (Sanket, 2026-12-26): finished book/research files live in "Pattern Pal Data by Muse" (00 Research + one folder per book) mirrored on PC Desktop, Google Drive and Muse workspace; any change here replaces the PC + Drive copy in the same session, with MANIFEST.txt checksums.
+
+## 2026-12-27 — Book 1 bottom band clipped in KDP Print Previewer
+- Cause: front built at trim size 2550x3300 (no bleed), stretched into bleed wrap; band text only ~0.04in inside trim, clipped.
+- Fix: cover-v14-final at bleed size 2588x3375, band text bottom clearance 0.44in from bleed edge (0.315in inside trim), wrap rebuilt no-stretch, QC guides overlay inspected.
+- Rule: build front/back at bleed size; all text >=0.25in inside trim (>=0.375in from bleed edge); overlay trim+safe guides before delivery.
