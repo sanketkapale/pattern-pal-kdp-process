@@ -16,6 +16,16 @@ P1 items done: dedup ledger (3,600 entries, 2,232 unique; legacy cross-book
 overlap 362 normalized recorded), trademark sweep (109 hard terms, 0 hits;
 11 review-tier generic terms, descriptive context), consolidated catalog
 manifest, one-command regression gate (`pipeline_gate.py`, PASS exit 0,
-candidate-overlap rejection negative-tested), trivia source log (200 rows,
-fact-check still pending). Remaining gated on owner: upload go-ahead,
-DataForSEO $50, Book 4 pick / 2-per-week cadence start.
+candidate-overlap rejection negative-tested), trivia source log (200 rows).
+Remaining gated on owner: DataForSEO $50, Book 4 pick / 2-per-week cadence
+start.
+
+## Trivia fact-check + upload prep 2026-12-27 (evening)
+Book 1 trivia fact-check done: 100 checked, 74 pass / 22 fix / 4 uncertain,
+no howlers. All 26 corrected wordings applied to content sources, interior
+rebuilt (156pp, grids unchanged via cache) and full QC re-run: margins 0
+violations, overlaps 0, 1,800 words exactly once in 8 directions, solutions
+match. Book 1 + Cozy Gothic chosen as this week's 2 paperbacks (Classic TV
+next week from Sun 3 Jan 2027); copy-paste upload sheet prepared, stop point
+Save as Draft after zero-error Print Previewer + royalty check. Publish
+still owner's explicit call; nothing published/spent.
