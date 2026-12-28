@@ -29,3 +29,6 @@ match. Book 1 + Cozy Gothic chosen as this week's 2 paperbacks (Classic TV
 next week from Sun 3 Jan 2027); copy-paste upload sheet prepared, stop point
 Save as Draft after zero-error Print Previewer + royalty check. Publish
 still owner's explicit call; nothing published/spent.
+
+## Book 2 repeat fix + repeat-cap rule 2026-12-28
+Owner rule: no word in more than 6 puzzles per 100-puzzle book (hard cap, aim <=4); pipeline gate FAILs above 6 (negative-tested with a synthetic x7 candidate). Book 2: 51 replacements, 30 puzzles regenerated, max repeat 14 -> 6, unique 1,162 -> 1,213, overlap 362 (29.8%), interior rebuilt 156pp, full audit clean. Dedup ledger rebuilt (3,600 entries, 2,283 unique). Book 2 still unpublished, slot Sun 3 Jan 2027, Publish remains owner's explicit call.

@@ -36,3 +36,8 @@ Rule: full audit after every fix — rendered visual inspection + margins + over
 - Cause: front built at trim size 2550x3300 (no bleed), stretched into bleed wrap; band text only ~0.04in inside trim, clipped.
 - Fix: cover-v14-final at bleed size 2588x3375, band text bottom clearance 0.44in from bleed edge (0.315in inside trim), wrap rebuilt no-stretch, QC guides overlay inspected.
 - Rule: build front/back at bleed size; all text >=0.25in inside trim (>=0.375in from bleed edge); overlay trim+safe guides before delivery.
+
+## 2026-12-28 — Heavy word repeats in Book 2 content (APPLAUSE x14)
+- Cause: content generation had no per-word repeat cap; 17 words exceeded 6 uses (APPLAUSE x14, CURTAIN x13, LAUGHTER x11), so readers met the same word every ~7 puzzles. Dedup ledger measured it but nothing blocked it.
+- Fix: 51 excess occurrences replaced with fresh theme words (none from Book 1), 30 puzzles re-solved with Blood gridforge, independent Python audit 0 errors, interior rebuilt and full QC re-run (156pp, 0 margin/overlap violations, rendered pages inspected). Max repeat now 6; unique words 1,162 -> 1,213.
+- Rule (owner, 2026-12-28): in a 100-puzzle word-search book, no word may appear in more than 6 puzzles — hard cap, pipeline gate FAILs above 6; aim for <=4 during content generation. Candidate overlap vs dedup ledger >10% also rejected.
