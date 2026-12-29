@@ -41,3 +41,8 @@ Rule: full audit after every fix — rendered visual inspection + margins + over
 - Cause: content generation had no per-word repeat cap; 17 words exceeded 6 uses (APPLAUSE x14, CURTAIN x13, LAUGHTER x11), so readers met the same word every ~7 puzzles. Dedup ledger measured it but nothing blocked it.
 - Fix: 51 excess occurrences replaced with fresh theme words (none from Book 1), 30 puzzles re-solved with Blood gridforge, independent Python audit 0 errors, interior rebuilt and full QC re-run (156pp, 0 margin/overlap violations, rendered pages inspected). Max repeat now 6; unique words 1,162 -> 1,213.
 - Rule (owner, 2026-12-28): in a 100-puzzle word-search book, no word may appear in more than 6 puzzles — hard cap, pipeline gate FAILs above 6; aim for <=4 during content generation. Candidate overlap vs dedup ledger >10% also rejected.
+
+## 2026-12-29 — Book 2 cover v4 same bleed-stretch error as Book 1 (caught in pre-slot trim-safe audit)
+- Cause: approved v4 front built at trim size (8.5x11in) and stretched into bleed wrap; bottom red-band text only 0.18in inside trim (safe line 0.25in), marquee bulbs 0.03in from top trim edge.
+- Fix: v5 wrap built at full bleed, no stretch; band text 0.35in inside trim, bulbs inside safe line front/back, title margins 0.44in+, design unchanged. Trim+safe overlay rendered and visually inspected. Owner approved replacement 2026-12-29; production cover-wrap.pdf replaced and synced workspace/Drive/PC/GitHub.
+- Rule reinforced: EVERY book's wrap gets trim+safe overlay audit before its publish slot, even if design was previously approved — approval of design is not approval of geometry.
